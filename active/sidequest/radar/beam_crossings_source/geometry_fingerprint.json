@@ -1,0 +1,12 @@
+{
+  "site_lat_deg": 33.375,
+  "site_lon_deg": -111.625,
+  "site_alt_m": 276.7,
+  "scan_period_s": 10.0,
+  "range_min_m": 1000.0,
+  "range_max_m": 200000.0,
+  "elevation_min_deg": 0.3,
+  "elevation_max_deg": 30.0,
+  "snr_ref_db": 15.0,
+  "range_ref_m": 50000.0
+}

@@ -1,0 +1,5 @@
+date,n_scans,trajectories_in_coverage,opportunities,mean_pd,det_target,det_noise,det_clutter,fa_per_scan,truth_file,detections_file
+2022-06-06,8640,1249,155507,1.0,155507,0,0,0.0,/home/ian/working/WHACK/data/active/radar/stage06/radar_truth_2022-06-06.csv,/home/ian/working/WHACK/data/active/radar/stage06/radar_detections_2022-06-06.csv
+2022-06-13,8640,1100,139075,1.0,139075,0,0,0.0,/home/ian/working/WHACK/data/active/radar/stage06/radar_truth_2022-06-13.csv,/home/ian/working/WHACK/data/active/radar/stage06/radar_detections_2022-06-13.csv
+2022-06-20,8640,1353,177021,1.0,177021,0,0,0.0,/home/ian/working/WHACK/data/active/radar/stage06/radar_truth_2022-06-20.csv,/home/ian/working/WHACK/data/active/radar/stage06/radar_detections_2022-06-20.csv
+2022-06-27,8640,1279,141769,1.0,141769,0,0,0.0,/home/ian/working/WHACK/data/active/radar/stage06/radar_truth_2022-06-27.csv,/home/ian/working/WHACK/data/active/radar/stage06/radar_detections_2022-06-27.csv

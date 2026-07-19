@@ -1,0 +1,96 @@
+{
+  "test_date": "2022-06-27",
+  "n_tracks": 30667,
+  "n_true": 21261,
+  "baseline_fpr": 0.862109291941314,
+  "methods": [
+    {
+      "method": "M-of-N",
+      "type": "classical",
+      "precision": 0.7164236511766146,
+      "recall": 0.9636893843187057,
+      "f1": 0.8218612113918974,
+      "f1_gate": 0.8484056821627673,
+      "auc": 0.5507430117124247,
+      "auc_clut_vs_aircraft": 0.5507430117124247,
+      "clutter_survival": 0.8348823413090766
+    },
+    {
+      "method": "SPRT",
+      "type": "classical",
+      "precision": 0.8648610323312536,
+      "recall": 0.8605898123324397,
+      "f1": 0.8627201357946107,
+      "f1_gate": 0.8607455615638608,
+      "auc": 0.8143711086984149,
+      "auc_clut_vs_aircraft": 0.8143711086984149,
+      "clutter_survival": 0.8904488827368005
+    },
+    {
+      "method": "GBM",
+      "type": "supervised ML",
+      "precision": 0.9386781841903991,
+      "recall": 0.9813273129203707,
+      "f1": 0.9595290654893304,
+      "f1_gate": 0.8857934583601367,
+      "auc": 0.9779160682722177,
+      "auc_clut_vs_aircraft": 0.9779160682722177,
+      "clutter_survival": 0.7803045283765078
+    },
+    {
+      "method": "GRU",
+      "type": "supervised ML",
+      "precision": 0.9445317763305636,
+      "recall": 0.9891350359813743,
+      "f1": 0.9663189817580297,
+      "f1_gate": 0.8936423348618168,
+      "auc": 0.9764141128311181,
+      "auc_clut_vs_aircraft": 0.9764141128311181,
+      "clutter_survival": 0.7435238283567333
+    },
+    {
+      "method": "IMM",
+      "type": "classical motion",
+      "precision": 0.7660486674391657,
+      "recall": 0.9328347678848596,
+      "f1": 0.8412546923713178,
+      "f1_gate": 0.848320895522388,
+      "auc": 0.7851239602472967,
+      "auc_clut_vs_aircraft": 0.7851239602472967,
+      "clutter_survival": 1.0
+    },
+    {
+      "method": "Traj-VAE",
+      "type": "one-class ML",
+      "precision": 0.8651881491571599,
+      "recall": 0.9559757302102441,
+      "f1": 0.9083189953746118,
+      "f1_gate": 0.8769118718135469,
+      "auc": 0.9213961917755713,
+      "auc_clut_vs_aircraft": 0.9213961917755713,
+      "clutter_survival": 0.7593434842792169
+    },
+    {
+      "method": "Latent-SDE",
+      "type": "one-class ML",
+      "precision": 0.8660842407360513,
+      "recall": 0.965194487559381,
+      "f1": 0.9129574018462907,
+      "f1_gate": 0.8772082878953107,
+      "auc": 0.9195029690975689,
+      "auc_clut_vs_aircraft": 0.9195029690975689,
+      "clutter_survival": 0.8267747676488036
+    },
+    {
+      "method": "Fusion",
+      "type": "label-free fusion",
+      "precision": 0.8437905107596577,
+      "recall": 0.918442218145901,
+      "f1": 0.8795351665428012,
+      "f1_gate": 0.867390669134119,
+      "auc": 0.8424850293002385,
+      "auc_clut_vs_aircraft": 0.8424850293002385,
+      "clutter_survival": 0.8334981214158592
+    }
+  ]
+}

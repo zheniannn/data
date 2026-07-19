@@ -1,0 +1,141 @@
+{
+  "site_lat_deg": 33.375,
+  "site_lon_deg": -111.625,
+  "site_alt_m": 276.7,
+  "scan_period_s": 10.0,
+  "range_min_m": 1000.0,
+  "range_max_m": 200000.0,
+  "elevation_min_deg": 0.3,
+  "elevation_max_deg": 30.0,
+  "range_resolution_m": 150.0,
+  "azimuth_beamwidth_deg": 1.5,
+  "sigma_range_m": 50.0,
+  "sigma_azimuth_deg": 0.2,
+  "frequency_hz": 2800000000.0,
+  "tx_peak_power_w": 15000.0,
+  "antenna_gain_db": 34.0,
+  "noise_figure_db": 4.0,
+  "system_loss_db": 9.34275733919638,
+  "noise_temp_k": 290.0,
+  "range_ref_m": 50000.0,
+  "rcs_ref_m2": 1.0,
+  "prf_hz": 749.481145,
+  "threshold_min_db": 13.0,
+  "clutter_n_patches": 25,
+  "clutter_range_max_m": 40000.0,
+  "clutter_snr_db": 12.0,
+  "clutter_patches": [
+    {
+      "range_m": 3220.9583771839666,
+      "azimuth_deg": 22.90093831507674
+    },
+    {
+      "range_m": 5265.9276169742425,
+      "azimuth_deg": 55.95192741643057
+    },
+    {
+      "range_m": 39489.27997128855,
+      "azimuth_deg": 217.97992391410187
+    },
+    {
+      "range_m": 7646.343942154398,
+      "azimuth_deg": 219.0687125314309
+    },
+    {
+      "range_m": 32542.867347264586,
+      "azimuth_deg": 126.9788387368527
+    },
+    {
+      "range_m": 14149.208523874313,
+      "azimuth_deg": 322.8961623223566
+    },
+    {
+      "range_m": 22618.357955148065,
+      "azimuth_deg": 341.2545781450586
+    },
+    {
+      "range_m": 10695.950594930171,
+      "azimuth_deg": 224.48968020688974
+    },
+    {
+      "range_m": 35459.15245887864,
+      "azimuth_deg": 141.89983285251506
+    },
+    {
+      "range_m": 19993.909464306595,
+      "azimuth_deg": 292.8462829129165
+    },
+    {
+      "range_m": 27179.123778182555,
+      "azimuth_deg": 148.80680581502162
+    },
+    {
+      "range_m": 1385.8475828773317,
+      "azimuth_deg": 44.146612278905415
+    },
+    {
+      "range_m": 10978.355590737996,
+      "azimuth_deg": 343.6651768079418
+    },
+    {
+      "range_m": 30904.882806517497,
+      "azimuth_deg": 196.80386332522295
+    },
+    {
+      "range_m": 23511.166849825935,
+      "azimuth_deg": 355.7969339356398
+    },
+    {
+      "range_m": 28727.481705552163,
+      "azimuth_deg": 129.58438821469528
+    },
+    {
+      "range_m": 26042.441642058595,
+      "azimuth_deg": 309.15039616222305
+    },
+    {
+      "range_m": 1563.547576352371,
+      "azimuth_deg": 95.9751501914443
+    },
+    {
+      "range_m": 32625.043407763016,
+      "azimuth_deg": 247.14431067568756
+    },
+    {
+      "range_m": 22672.837627580288,
+      "azimuth_deg": 79.5051466265168
+    },
+    {
+      "range_m": 17363.928124734994,
+      "azimuth_deg": 304.937036423347
+    },
+    {
+      "range_m": 13732.079437171788,
+      "azimuth_deg": 217.59830761373053
+    },
+    {
+      "range_m": 27962.76452740293,
+      "azimuth_deg": 14.430801525888949
+    },
+    {
+      "range_m": 35073.82369549027,
+      "azimuth_deg": 320.5863478883377
+    },
+    {
+      "range_m": 23873.128701939422,
+      "azimuth_deg": 302.3534332934214
+    }
+  ],
+  "seed": 20220606,
+  "_derived": {
+    "band": "S-band",
+    "wavelength_m": 0.107068735,
+    "bandwidth_hz": 999308.1933333334,
+    "snr_pulse_ref_db": 0.05450530111641133,
+    "snr_ref_db": 15.0,
+    "dwell_time_s": 0.041666666666666664,
+    "pulses_per_dwell": 31.228381041666665,
+    "integration_gain_db": 14.94549469888359,
+    "unambiguous_range_m": 200000.0
+  }
+}

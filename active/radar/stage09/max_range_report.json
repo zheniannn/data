@@ -1,0 +1,9 @@
+{
+  "detection_limit_km_empirical": 70.5,
+  "detection_limit_km_theory": 70.3,
+  "tracking_limit_km": 43.1,
+  "gap_scans": 3,
+  "min_crossings": 30,
+  "instrumented_range_km": 200.0,
+  "threshold_db": 8.0
+}

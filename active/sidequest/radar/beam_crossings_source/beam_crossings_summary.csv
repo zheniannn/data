@@ -1,0 +1,5 @@
+date,n_scans,scan_t0,trajectories_in_day,trajectories_in_coverage,crossings,output_file
+2022-06-06,8640,1654473600.0,19659,1249,155507,/home/ian/working/WHACK/data/active/sidequest/radar/beam_crossings_source/beam_crossings_2022-06-06.csv
+2022-06-13,8640,1655078400.0,19278,1100,139075,/home/ian/working/WHACK/data/active/sidequest/radar/beam_crossings_source/beam_crossings_2022-06-13.csv
+2022-06-20,8640,1655683200.0,24611,1353,177021,/home/ian/working/WHACK/data/active/sidequest/radar/beam_crossings_source/beam_crossings_2022-06-20.csv
+2022-06-27,8640,1656288000.0,18990,1279,141769,/home/ian/working/WHACK/data/active/sidequest/radar/beam_crossings_source/beam_crossings_2022-06-27.csv
